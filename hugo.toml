@@ -1,0 +1,34 @@
+baseURL = "https://thuthuycutei.github.io/thu-thuy-blog/"
+languageCode = "vi-vn"
+title = "Thu Thủy Dev - Blog lập trình mạng"
+theme = "PaperMod"
+
+[pagination]
+  pagerSize = 6
+
+[params]
+  author = "Thu Thủy Dev"
+  description = "Blog cá nhân chia sẻ về lập trình mạng, Java và JavaScript."
+  showReadingTime = true
+  defaultTheme = "auto" # 🌗 Tự chuyển sáng/tối theo hệ thống
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[menu]
+  [[menu.main]]
+    name = "🏠 Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "📝 Blog"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "👩‍💻 About"
+    url = "/about/"
+    weight = 3
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

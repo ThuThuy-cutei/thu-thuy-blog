@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Profile on Thu Thủy Dev - Blog lập trình mạng</title>
+    <link>http://localhost:1313/thu-thuy-blog/tags/profile/</link>
+    <description>Recent content in Profile on Thu Thủy Dev - Blog lập trình mạng</description>
+    <generator>Hugo -- 0.151.2</generator>
+    <language>vi-vn</language>
+    <lastBuildDate>Sat, 25 Oct 2025 22:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/thu-thuy-blog/tags/profile/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Giới thiệu — Thu Thủy Dev</title>
+      <link>http://localhost:1313/thu-thuy-blog/posts/2025-10-25-gioi-thieu/</link>
+      <pubDate>Sat, 25 Oct 2025 22:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/thu-thuy-blog/posts/2025-10-25-gioi-thieu/</guid>
+      <description>Giới thiệu ngắn về Thu Thủy Dev — blogger và lập trình viên mạng.</description>
+    </item>
+  </channel>
+</rss>

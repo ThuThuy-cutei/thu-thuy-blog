@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ .Title }} - {{ .Site.Title }}</title>
+    <link rel="stylesheet" href="/css/main.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="site-title"><a href="/">{{ .Site.Params.author }}</a></div>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/posts/">Blog</a>
+          <a href="/about/">About</a>
+        </nav>
+      </header>
+
+      <main class="layout">
+        <article>
+          <h1>{{ .Title }}</h1>
+          <p style="color:var(--muted);">{{ .Date.Format "02 Jan 2006" }} · {{ .ReadingTime }} phút đọc</p>
+          <div>
+            {{ .Content }}
+          </div>
+        </article>
+        <aside>
+          <section>
+            <h3>About</h3>
+            <p>{{ .Site.Params.author }} — Blog về lập trình mạng, Java & JavaScript.</p>
+          </section>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        © {{ now.Format "2006" }} {{ .Site.Params.author }} • Built with Hugo
+      </footer>
+    </div>
+  </body>
+</html>
